@@ -1,0 +1,54 @@
+
+@import url(https://fonts.bunny.net/css?family=jost:300,400,500,600,700|roboto:400,700);
+
+:root {
+    --col-bg-main: white;
+    --col-bg-sec: rgb(228, 228, 228);
+    --col-bg-trd: rgb(207, 207, 207);
+    --col-text-main: black;
+    --col-text-sec: rgb(71, 71, 71);
+
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    color: var(--col-text-main);
+    background-color: var(--col-bg-main);
+
+    font-size: 1.1rem;
+
+}
+
+
+h1 {
+    display: block;
+    margin: 16px auto;
+    width: fit-content;
+}
+
+.add-btn-container {
+    margin: 16px auto;
+    width: fit-content;
+
+}
+
+#container {
+    width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.book-card{
+    border: 1px var(--col-bg-trd) solid;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0px 0px 5px 1px var(--col-bg-sec);
+
+    background-color: var(--col-sec-bg);
+}
+
+.label {
+    font-weight: 700;
+}

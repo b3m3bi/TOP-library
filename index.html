@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Project: Library</title>
+    <script src="library.js" defer></script>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Mi biblioteca</h1>
+    <div class="add-btn-container">
+        <button class="add-btn">Add book</button>
+    </div>
+    <dialog class="add-modal">
+        <form class="add-book-form" action="submit">
+            <div>
+                <label for="title">Título</label>
+                <input type="text" name="title" id="title">
+            </div>
+            <div>
+                <label for="year">Año</label>
+                <input type="text" name="year" id="year">
+            </div>
+            <div>
+                <label for="author">Autor</label>
+                <input type="text" name="author" id="author">
+            </div>
+            <div>
+                <label for="pages">Páginas</label>
+                <input type="text" name="pages" id="pages">
+            </div>
+            <button class="save-book-btn">Guardar</button>
+        </form>
+    </dialog>
+    <div id="container"></div>
+</body>
+</html>
